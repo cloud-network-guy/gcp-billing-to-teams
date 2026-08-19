@@ -1,0 +1,17 @@
+[project]
+name = "gcp-billing-to-teams"
+version = "0.1.0"
+description = "Generate a weekly billing report, post to MS Teams Channel"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "functions-framework==3.*",
+    "google-cloud-bigquery==3.*",
+    "gunicorn==26.*",
+    "hypercorn==0.18.*",
+    "requests==2.*",
+]
+
+[tool.setuptools]
+packages = []
+
